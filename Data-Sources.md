@@ -1,3 +1,7 @@
+Test Data on Zipcodes:
+North Park 92104
+El Centro 92243
+
 1. yelp
 pull back restaurants
 zipcodes
