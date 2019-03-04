@@ -5,7 +5,7 @@ The Yelp API only supports bring back 50 records at a time and the code uses an 
 
 The code is dependent upon the secrets.py that contains the API key for Yelp. The "Scott" folder contains the .gitignore file that prevents the secrets.py from being uploaded to GitHub.
 
-The "Ouput" folder contains the .CSV of the businesses for the zip code.  This can be loaded into a Pandas dataframe. The search for 92104 returned 119 businesses.
+The "Ouput" folder contains the .CSV of the businesses for the zip code.  This can be loaded into a Pandas dataframe. The search for 92104 returned 119 businesses (https://github.com/connie-hu/DataViz_Project/blob/ScottData/Scott/Output/YelpData_92104.csv).
  
   
 ### Schema
