@@ -5,3 +5,7 @@ Yelp:
 uszipcode:
 
 https://pypi.org/project/uszipcode/
+
+Generate Random Zipcodes:
+
+https://pypi.org/project/barnum/
