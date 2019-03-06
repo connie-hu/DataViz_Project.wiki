@@ -21,3 +21,5 @@ ________
 Is GF more expensive?  Is that a limiting factor (this is shot in the dark
 
 6. One more graph... something with the price levels of the restaurants. Do GF restaurants tend to be more expensive than the average establishment?  Why?  More affluence, nicer restaurants?  (Compare with star rating???).  Needs some thought… cost of GF, etc
+
+7. Something with google trends data that relates...
