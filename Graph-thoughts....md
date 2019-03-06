@@ -1,5 +1,7 @@
 # Graph Ideas:
 
+Libraries: gmaps, arcGIS, etc
+
 Does it need to be a rich neighborhood?  Or just have a lot of rich people in it?
 
 1. (Number of households over 200k, vs.number of restaurants) for each zip(scatter)
