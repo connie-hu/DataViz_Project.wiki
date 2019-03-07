@@ -12,22 +12,22 @@ Our project is to uncover patterns in gluten-friendly locations with income area
 3. Where are the most affluent neighborhoods based on income by zip codes?
 4. What does the heatmap of gluten-free restaurants/stores look like with the heatmap of highest income areas by zipcodes?
 5. Are there fewer options of gluten-friendly stores/restaurants in lower income areas?
-6. 
+6. Is there a trend in age demo vs locations of gluten-friendly restaurants/stores?
+7. What does the age group and wealth demo look like?
 
 ## Data Sets to be Used
 1. Yelp API
 2. Census API
 
 
-## Deliverables
-1. heatmeaps locations of gluten-free locations
-2. comparisons between hotspots and google trends/interests
-3. wealth demo vs heatmaps of gluten-free restaurants
-4. price of restaurants vs wealth demo 
-5. are there areas that are searching for gluten-free options but not living within the heatmap/google trend areas.
-6. model - final results based on your location, the model will tell you Y or N if you're in an area of good place to offer it since    there's a demand for it.
-7. change in population over the years and google trend data.
-8. 
+## Deliverables (ideally 2 per question)
+1. heatmap of locations of gluten-friendly locations by zipcodes
+2. heatmap of income levels by zipcodes
+3. wealth demo vs heatmaps of gluten-friendly options
+4. price of gluten-friendly restaurants/stores vs wealth demo 
+5. age group vs locations of gluten-friendly restaurants/stores
+6. age group vs welth demo figure
 
+Note: recommend focusing analysis on techniques such as aggregation, correlation, comparison, summary statistics, sentiment analysis, and time series analysis
 
 
