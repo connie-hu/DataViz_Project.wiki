@@ -8,7 +8,8 @@ Maps:
 1-2.  Pick two area codes in San Diego county (92104 and 92113) Mark median income on the Surface area and then plot the restaurants as points ... To "illustrate" the issue 92104, 92113 (income twice as much yet 3 times more GF restaurants)-- from individual zip code files.
 
 
-3. (Median income vs number of restaurants)(scatter)
+3. (Median income vs number of restaurants)(scatter) ---
+(median income vs. total number of rest...)
 
 ___________
 
