@@ -1,5 +1,4 @@
-
-# Graph Ideas:
+# Telling a Story with Data...
 ### 
 Libraries: gmaps, arcGIS, etc
 
@@ -26,3 +25,5 @@ Is GF more expensive?  Is that a limiting factor (this is shot in the dark
 6. One more graph... something with the price levels of the restaurants. Do GF restaurants tend to be more expensive than the average establishment?  Why?  More affluence, nicer restaurants?  (Compare with star rating???).  Needs some thought… cost of GF, etc
 
 7. Something with google trends data that relates...
+
+8.  I think a pie chart would actually work here to classify the prices:  % of gf restaurants that are $, $$, $$$,etc.. showing that gf may cost more which we will also take into account
