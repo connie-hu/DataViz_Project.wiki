@@ -15,9 +15,9 @@ ___________
 
 Does it need to be a rich neighborhood?  Or just have a lot of rich people in it? (pop density factors in...)
 
-1. (Number of households over 200k, vs.number of restaurants) for each zip(scatter)
+1. (Percent of households over 200k, vs.  number of restaurants)(scatter)
+2. (Percent of households over 200k, vs.  number of GF restaurants)(scatter)
 
-2. (Percent of households over 200k, vs.  number of rest)(scatter)
 
 __________
 
